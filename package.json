@@ -1,0 +1,35 @@
+{
+  "name": "ccm",
+  "version": "1.0.0",
+  "description": "Claude Code Manager - iTerm2 窗口管理工具",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ccm": "./bin/ccm.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "keywords": [
+    "cli",
+    "iterm2",
+    "claude",
+    "terminal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.15.1",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "ink": "^6.6.0",
+    "react": "^19.2.3",
+    "run-applescript": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "@types/react": "^19.2.8",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
